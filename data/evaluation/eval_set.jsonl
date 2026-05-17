@@ -1,0 +1,4 @@
+{"question":"What controls are needed before approving a high-risk AI decision?","expected_keywords":["human review","audit log","fairness","privacy","documented evidence"],"expected_source":"ai_governance_policy"}
+{"question":"When should a retention offer be recommended?","expected_keywords":["probability of churn","expected business value","saved revenue","cost"],"expected_source":"customer_retention_playbook"}
+{"question":"What should be monitored after an AI system is deployed?","expected_keywords":["latency","error rate","data drift","feedback rating","confidence"],"expected_source":"model_monitoring_guide"}
+{"question":"How should a RAG system be evaluated?","expected_keywords":["retrieval accuracy","citation coverage","answer relevance","latency"],"expected_source":"evaluation_notes"}

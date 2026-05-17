@@ -1,0 +1,22 @@
+paths:
+  artifact_dir: artifacts
+  index_path: artifacts/index/vector_store.joblib
+  monitoring_db: artifacts/monitoring/events.db
+  evaluation_report: artifacts/reports/evaluation_report.json
+  sample_docs_dir: data/sample_docs
+
+chunking:
+  chunk_size_words: 180
+  chunk_overlap_words: 40
+
+retrieval:
+  default_top_k: 4
+  min_relevance_score: 0.05
+
+decision:
+  approve_threshold: 0.72
+  review_threshold: 0.42
+
+monitoring:
+  low_score_threshold: 0.08
+  high_latency_ms: 1500
